@@ -1,13 +1,13 @@
 class Solution {
     public int minimumRefill(int[] plants, int capacityA, int capacityB) {
-        int n=plants.length;
-        int left=0;
+        int n= plants.length;
+        int left= 0;
         int right=n-1;
         int refil=0;
-        int canA=capacityA;
+        int canA= capacityA;
         int canB=capacityB;
         while(left<right){
-            if(plants[left]<=capacityA){
+            if(capacityA>=plants[left]){
                 capacityA-=plants[left];
                 left++;
             }
@@ -17,7 +17,7 @@ class Solution {
                 left++;
                 refil++;
             }
-            if(plants[right]<=capacityB){
+            if(capacityB>=plants[right]){
                 capacityB-=plants[right];
                 right--;
             }
@@ -29,8 +29,8 @@ class Solution {
             }
         }
         if(left==right && plants[left]>Math.max(capacityA,capacityB)){
-            refil++;
+                refil++;
         }
-        return refil;        
+        return refil;
     }
 }
