@@ -237,6 +237,7 @@ My LeetCode solutions in Java for Data Structures and Algorithms.
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0061-rotate-list) |
@@ -265,6 +266,7 @@ My LeetCode solutions in Java for Data Structures and Algorithms.
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0066-plus-one) |
@@ -336,6 +338,7 @@ My LeetCode solutions in Java for Data Structures and Algorithms.
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
