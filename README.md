@@ -216,6 +216,7 @@ My LeetCode solutions in Java for Data Structures and Algorithms.
 | [0974-subarray-sums-divisible-by-k](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [2485-find-the-pivot-integer](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/2485-find-the-pivot-integer) |
 ## String
 |  |
 | ------- |
@@ -275,6 +276,7 @@ My LeetCode solutions in Java for Data Structures and Algorithms.
 | [0202-happy-number](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [2396-strictly-palindromic-number](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/2396-strictly-palindromic-number) |
+| [2485-find-the-pivot-integer](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/2485-find-the-pivot-integer) |
 ## Divide and Conquer
 |  |
 | ------- |
