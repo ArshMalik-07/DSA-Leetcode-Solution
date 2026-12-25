@@ -74,6 +74,7 @@ My LeetCode solutions in Java for Data Structures and Algorithms.
 | [1652-defuse-the-bomb](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/1652-defuse-the-bomb) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2105-watering-plants-ii](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/2105-watering-plants-ii) |
+| [3875-construct-uniform-parity-array-i](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -281,6 +282,7 @@ My LeetCode solutions in Java for Data Structures and Algorithms.
 | [0263-ugly-number](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/0263-ugly-number) |
 | [2396-strictly-palindromic-number](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/2396-strictly-palindromic-number) |
 | [2485-find-the-pivot-integer](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/2485-find-the-pivot-integer) |
+| [3875-construct-uniform-parity-array-i](https://github.com/ArshMalik-07/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Divide and Conquer
 |  |
 | ------- |
